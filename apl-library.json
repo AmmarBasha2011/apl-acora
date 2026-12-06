@@ -1,0 +1,20 @@
+{
+  "name": "acora",
+  "package": "acora",
+  "version": "1.0.0",
+  "title": "مكتبة acora — مكتبة acora للغة APL للغة APL",
+  "description": "مكتبة acora للغة APL. كلمات عربية للغة APL تلف حزمة acora.",
+  "entry": "acora_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "acora"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "acora"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-acora"
+}
