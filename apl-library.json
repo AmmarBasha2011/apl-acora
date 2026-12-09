@@ -3,7 +3,7 @@
  "package": "acora",
  "version": "1.0.0",
  "title": "مكتبة acora للغة APL",
- "description": "مكتبة acora للغة APL. كلمات عربية للغة APL تلف حزمة acora.",
+ "description": "بحث سريع عن كلمات مفتاحية متعددة في النصوص بأسماء عربية: بناء محرك البحث وتحديثه.",
  "entry": "acora_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
